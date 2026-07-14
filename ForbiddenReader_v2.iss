@@ -22,13 +22,13 @@ AppVersion=2.0
 AppVerName=ForbiddenReader 2.0
 AppPublisher=Forbidden Cheese Development
 AppPublisherURL=https://sites.google.com/view/forbidden-cheese
-DefaultDirName={autopf}\ForbiddenReader
+DefaultDirName={localappdata}\ForbiddenReader
 DefaultGroupName=ForbiddenReader
 OutputDir=Output
 OutputBaseFilename=ForbiddenReader_Setup_v2
 Compression=lzma2
 SolidCompression=yes
-PrivilegesRequired=admin
+PrivilegesRequired=lowest
 WizardStyle=modern
 WizardResizable=no
 MinVersion=6.2
@@ -48,9 +48,10 @@ Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription:
 ; STEP 1: Build this first, then copy to the v2 folder:
 ;   python -m PyInstaller --onefile --windowed --name ForbiddenReader "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\ForbiddenReader.py"
 ;   Copy-Item "C:\Users\b3ar\dist\ForbiddenReader.exe" "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\ForbiddenReader.exe"
-Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\ForbiddenReader.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\dist\ForbiddenReader.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 ; ── Brand assets ─────────────────────────────────────────────────────────────
+Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\ForbiddenReader.ico"; DestDir: "{app}"; Flags: ignoreversion
 Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\ForbidLogo2.png"; DestDir: "{app}"; Flags: ignoreversion
 Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\SplashVideo.mp4"; DestDir: "{app}"; Flags: ignoreversion
 Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\SplashSound.wav"; DestDir: "{app}"; Flags: ignoreversion
@@ -64,10 +65,9 @@ Source: "D:\Forbid_Files\Forbidden_Reader--Origins\ForbiddenReader-v2\piper\*"; 
 
 
 [Icons]
-Name: "{group}\ForbiddenReader"; Filename: "{app}\ForbiddenReader.exe"
+Name: "{group}\ForbiddenReader"; Filename: "{app}\ForbiddenReader.exe"; IconFilename: "{app}\ForbiddenReader.ico"
 Name: "{group}\Uninstall ForbiddenReader"; Filename: "{uninstallexe}"
-Name: "{commondesktop}\ForbiddenReader"; Filename: "{app}\ForbiddenReader.exe"; Tasks: desktopicon
-
+Name: "{userdesktop}\ForbiddenReader"; Filename: "{app}\ForbiddenReader.exe"; Tasks: desktopicon; IconFilename: "{app}\ForbiddenReader.ico"
 
 [Run]
 Filename: "{app}\ForbiddenReader.exe"; Description: "Launch ForbiddenReader now"; Flags: nowait postinstall skipifsilent

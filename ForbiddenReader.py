@@ -766,6 +766,11 @@ def main():
     # (colours defined at top of file — DARK_BG, PANEL_BG, ACCENT, etc.)
 
     root = tk.Tk()
+    try:
+        root.iconbitmap(os.path.join(APP_DIR, "ForbiddenReader.ico"))
+    except Exception:
+        pass
+    
     root.title("ForbiddenReader — Forbidden Cheese Development")
     root.geometry("900x660")
     root.minsize(620, 500)
