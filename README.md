@@ -138,7 +138,7 @@ Voices marked `high` (cori-high, lessac-high) use larger neural models and take 
 
 **Developer:** Bear
 **Studio:** Forbidden Cheese Development
-**Portfolio:** [sites.google.com/view/forbidden-cheese](https://sites.google.com/view/forbidden-cheese)
+**Portfolio:** [beararmd.github.io](https://beararmd.github.io)
 
 ---
 

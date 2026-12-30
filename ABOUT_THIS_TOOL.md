@@ -110,7 +110,7 @@ The voice dropdown auto-detects any `.onnx` file in the install folder. To add a
 
 **Bear**
 Forbidden Cheese Development
-[sites.google.com/view/forbidden-cheese](https://sites.google.com/view/forbidden-cheese)
+[beararmd.github.io](https://beararmd.github.io)
 
 ---
 
